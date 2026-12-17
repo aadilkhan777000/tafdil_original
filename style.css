@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Inter:wght@400;600;700;800&display=swap');
+:root{--gold:#f8d77d;--gold2:#b8791c;--red:#9c160e;--ink:#080604}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#56320e,#120a04 60%,#050403);color:#ffe8ad;font-family:Inter,Arial,sans-serif}
+button{font:inherit;cursor:pointer}
+.hidden{display:none!important}
+.landing{position:relative;min-height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:20px clamp(14px,4vw,54px);background:linear-gradient(180deg,rgba(5,3,1,.42),rgba(5,3,1,.2) 45%,#080503 100%),url('assets/tafdil-royal-cover.png') center 35%/cover no-repeat}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.player,.wallet{display:flex;align-items:center;gap:10px;padding:10px 17px;border:1px solid #dca849;border-radius:30px;background:#100a05dd;box-shadow:0 0 16px #d99b3240;font-size:12px}
+.avatar{font-size:25px}.player b{color:var(--gold)}
+.wallet{font-size:18px}.wallet small{font-size:9px;letter-spacing:1px;display:block;color:#e7c77e}
+.hero-content{text-align:center;margin:auto 0;padding:30px 0 22px;text-shadow:0 3px 10px #000}
+.crown{font-size:50px;color:var(--gold);filter:drop-shadow(0 0 14px #ffbd35)}
+.eyebrow,.tagline{letter-spacing:4px;color:#ffe7a0;font-size:clamp(10px,2vw,15px)}
+.hero-content h1{font:900 clamp(54px,12vw,125px)/.95 Cinzel,Georgia,serif;letter-spacing:5px;margin:8px 0;color:#ffe49a;text-shadow:0 4px 0 #7a3907,0 0 28px #ffb21f}
+.hero-content h1 span{font:600 18px Inter;vertical-align:top}
+.hero-content h2{font:800 clamp(25px,5vw,53px) Cinzel,Georgia,serif;margin:8px 0;color:#fff0c9}
+.edition{display:inline-block;border:1px solid var(--gold);padding:8px 25px;border-radius:30px;background:#240b06d9;color:var(--gold);font:700 12px Cinzel;letter-spacing:2px}
+.tagline{font:700 clamp(12px,2vw,19px) Cinzel;margin:22px 0}
+.play-button{border:2px solid #ffe9a4;border-radius:50px;padding:17px clamp(36px,8vw,90px);background:linear-gradient(#f5d77c,#a91d0e 52%,#5c0905);color:#fff2c7;font:900 clamp(20px,4vw,31px) Cinzel;letter-spacing:2px;box-shadow:0 0 30px #ffb21d99,inset 0 2px 5px #fff8;transition:.2s}
+.play-button:hover{transform:scale(1.05);filter:brightness(1.15)}
+.disclaimer{font-size:10px;color:#e4d2a6;margin-top:15px}
+.feature-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:900px;width:100%;margin:0 auto 15px}
+.feature-row article{display:flex;flex-direction:column;align-items:center;gap:6px;padding:13px 7px;border:1px solid #c18b34;border-radius:13px;background:#100904e8;box-shadow:inset 0 0 15px #b7791e33;text-align:center}
+.feature-row article span{font-size:27px}.feature-row b{font:700 11px Cinzel;color:var(--gold)}.feature-row small{font-size:10px;color:#e5d1a0}
+footer{text-align:center;padding:13px 5px;color:#d0a85e;font:600 10px Cinzel;letter-spacing:2px}
+.game-screen{max-width:1250px;margin:18px auto;padding:12px;border:2px solid var(--gold2);border-radius:20px;background:linear-gradient(145deg,#271708,#090604);box-shadow:0 0 30px #d18b1e44}
+.game-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;border-bottom:1px solid #96631e}
+.game-header>div:nth-child(2){text-align:center;font:800 25px Cinzel;color:var(--gold)}
+.game-header small{display:block;font:10px Inter;letter-spacing:2px}
+.back-button,.coin-pill{border:1px solid #bd8b37;border-radius:25px;background:#160d06;color:#ffe4a0;padding:10px 15px}
+.game-heading{text-align:center;font:700 22px Cinzel;letter-spacing:4px;color:var(--gold);padding:20px 5px}
+.game-layout{display:grid;grid-template-columns:170px minmax(0,1fr) 170px;gap:14px;align-items:stretch}
+.side-panel{border:1px solid #a9792d;border-radius:13px;padding:14px;background:linear-gradient(#39220c,#100904);display:flex;flex-direction:column;gap:16px;justify-content:center}
+.side-panel h3{font:700 13px Cinzel;color:var(--gold);text-align:center}
+.side-panel p{font-size:12px;display:flex;align-items:center;gap:8px}.side-panel p span{font-size:10px}
+.bonus-panel button{padding:12px 8px;border:1px solid #ffdf87;border-radius:9px;background:linear-gradient(#e7bd59,#8e4c0c);color:#1a0d03;font-weight:800}
+.small-note{font-size:10px!important;line-height:1.5;color:#d7c294}
+.machine{min-width:0;border:4px ridge #d5a144;border-radius:14px;background:#070503;padding:12px;box-shadow:0 0 20px #e6a42c55}
+.reels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.reel{display:flex;flex-direction:column;gap:7px;min-width:0}
+.symbol{height:clamp(62px,9vw,105px);display:grid;place-items:center;border:2px solid #c99a4a;border-radius:9px;background:radial-gradient(#563715,#100904 70%);font-size:clamp(25px,4vw,45px);text-shadow:0 0 15px #ffd15a;box-shadow:inset 0 0 13px #d58d2444}
+.symbol.win{animation:shine .45s infinite alternate}
+@keyframes shine{to{box-shadow:0 0 24px #ffcf55,inset 0 0 20px #ffdc65}}
+.game-controls{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:9px;align-items:center;margin-top:14px}
+.bet-control,.turbo-button{border:1px solid #bb8532;border-radius:10px;background:#170d05;color:#ffe3a0;padding:9px;text-align:center}
+.bet-control small{display:block;font-size:9px;letter-spacing:1px;margin-bottom:7px}
+.bet-control div{display:flex;align-items:center;justify-content:space-around;gap:5px}
+.bet-control button{width:25px;height:25px;border:0;border-radius:50%;background:#a66b17;color:white;font-weight:900}
+.spin-button{border:2px solid #ffe69b;border-radius:40px;padding:15px 8px;background:linear-gradient(#78ed44,#087b16);color:white;font:900 23px Cinzel;text-shadow:1px 2px #14500b;box-shadow:0 0 17px #6dff4c66}
+.turbo-button{height:100%;font-weight:800}
+.score-row{display:flex;justify-content:space-around;gap:10px;flex-wrap:wrap;margin:14px 0 4px;font-size:11px;color:#cdb47f}
+.score-row b{color:var(--gold);margin-left:5px}.message{text-align:center;min-height:30px;padding:12px 4px;color:#ffe08b;font-size:13px}
+button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:800px){.game-layout{grid-template-columns:1fr}.side-panel{flex-direction:row;flex-wrap:wrap;align-items:center}.side-panel h3{width:100%}.side-panel p{flex:1;min-width:100px}.bonus-panel{justify-content:center}.bonus-panel button{max-width:240px}.game-screen{margin:4px}}
+@media(max-width:520px){.landing{background-position:center;background-size:auto 100%;padding:12px}.topbar{align-items:flex-start}.player,.wallet{padding:8px;font-size:10px}.feature-row{grid-template-columns:repeat(2,1fr)}.hero-content{padding:35px 0}.game-screen{padding:6px}.machine{padding:6px}.reels{gap:4px}.symbol{height:58px;font-size:25px}.game-controls{grid-template-columns:1fr 1.3fr}.turbo-button{grid-column:1/-1;padding:12px}.game-header>div:nth-child(2){font-size:18px}.game-heading{font-size:17px}}

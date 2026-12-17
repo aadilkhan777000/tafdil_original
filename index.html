@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120902">
+  <title>TAFDIL™ — Mega Slots</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="landing" id="home">
+      <div class="topbar">
+        <div class="player"><span class="avatar">👑</span><span>GUEST PLAYER<br><b>ID: TAFDIL001</b></span></div>
+        <div class="wallet">🪙 <span id="homeCoins">1,000</span> <small>VIRTUAL COINS</small></div>
+      </div>
+      <div class="hero-content">
+        <div class="crown">♛</div>
+        <p class="eyebrow">WELCOME TO THE ROYAL ARCADE</p>
+        <h1>TAFDIL<span>™</span></h1>
+        <h2>MEGA SLOTS</h2>
+        <div class="edition">✦ ORIGINAL EDITION ✦</div>
+        <p class="tagline">PLAY BEYOND ORDINARY</p>
+        <button class="play-button" id="playButton">▶ &nbsp; PLAY NOW</button>
+        <p class="disclaimer">A custom virtual arcade experience · No real-money play</p>
+      </div>
+      <div class="feature-row">
+        <article><span>🏆</span><b>ACHIEVEMENTS</b><small>Unlock your glory</small></article>
+        <article><span>🎁</span><b>DAILY BONUS</b><small>Virtual coin rewards</small></article>
+        <article><span>🎡</span><b>SPIN BONUS</b><small>Arcade surprises</small></article>
+        <article><span>⚡</span><b>TURBO MODE</b><small>Faster animations</small></article>
+      </div>
+      <footer>TAFDIL™ · A ROYAL GAMING EXPERIENCE</footer>
+    </section>
+
+    <section class="game-screen hidden" id="game">
+      <header class="game-header">
+        <button class="back-button" id="homeButton">← HOME</button>
+        <div><strong>TAFDIL™</strong><small>MEGA SLOTS · ORIGINAL EDITION</small></div>
+        <div class="coin-pill">🪙 <span id="coins">1,000</span></div>
+      </header>
+      <div class="game-heading">♛ &nbsp; ROYAL TEMPLE &nbsp; ♛</div>
+      <div class="game-layout">
+        <aside class="side-panel">
+          <h3>ROYAL FEATURES</h3>
+          <p>🦁 <span>GOLDEN LION WILD</span></p>
+          <p>💎 <span>DIAMOND SYMBOLS</span></p>
+          <p>🎡 <span>ROYAL WHEEL</span></p>
+          <p>🎁 <span>SPIN BONUS</span></p>
+        </aside>
+        <div class="machine">
+          <div class="reels" id="reels" aria-label="Five slot reels"></div>
+          <div class="game-controls">
+            <div class="bet-control">
+              <small>VIRTUAL BET</small>
+              <div><button id="betDown" aria-label="Decrease virtual bet">−</button><b id="bet">10</b><button id="betUp" aria-label="Increase virtual bet">+</button></div>
+            </div>
+            <button class="spin-button" id="spinButton">SPIN</button>
+            <button class="turbo-button" id="turboButton">⚡ TURBO: OFF</button>
+          </div>
+          <div class="score-row">
+            <span>BEST SCORE <b id="best">0</b></span>
+            <span>SESSION POINTS <b id="total">0</b></span>
+          </div>
+          <p class="message" id="message" aria-live="polite">Welcome to TAFDIL Royal Arcade!</p>
+        </div>
+        <aside class="side-panel bonus-panel">
+          <h3>ARCADE REWARDS</h3>
+          <button id="bonusButton">🎁 CLAIM +50 BONUS</button>
+          <p class="small-note">Virtual points only. No deposits, cash prizes or withdrawals.</p>
+        </aside>
+      </div>
+      <footer>TAFDIL™ MEGA SLOTS · CUSTOM VIRTUAL ARCADE CONCEPT</footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
